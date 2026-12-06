@@ -1,0 +1,25 @@
+/* Shared button style: every button has a pink background. */
+button,
+input[type="button"],
+input[type="submit"],
+.btn,
+.btn-outline-secondary,
+.btn-outline-danger,
+.nav-tabs .nav-link {
+  background-color: #ff69b4;
+  color: #000;
+  border-color: #d6529a;
+}
+
+button:hover,
+input[type="button"]:hover,
+input[type="submit"]:hover,
+.btn:hover,
+.btn-outline-secondary:hover,
+.btn-outline-danger:hover,
+.nav-tabs .nav-link:hover,
+.nav-tabs .nav-link.active {
+  background-color: #ff4fa3;
+  color: #000;
+  border-color: #d6529a;
+}
